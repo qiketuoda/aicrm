@@ -1,0 +1,158 @@
+# Casbin 策略文件
+# 格式说明：
+# p, 角色, 资源, 操作, 数据范围
+# g, 用户, 角色
+
+# 管理员角色权限
+p, admin, customer, create, all
+p, admin, customer, read, all
+p, admin, customer, update, all
+p, admin, customer, delete, all
+p, admin, customer, export, all
+
+p, admin, contact, create, all
+p, admin, contact, read, all
+p, admin, contact, update, all
+p, admin, contact, delete, all
+
+p, admin, follow_up, create, all
+p, admin, follow_up, read, all
+p, admin, follow_up, update, all
+p, admin, follow_up, delete, all
+
+p, admin, opportunity, create, all
+p, admin, opportunity, read, all
+p, admin, opportunity, update, all
+p, admin, opportunity, delete, all
+
+p, admin, contract, create, all
+p, admin, contract, read, all
+p, admin, contract, update, all
+p, admin, contract, delete, all
+
+p, admin, order, create, all
+p, admin, order, read, all
+p, admin, order, update, all
+p, admin, order, delete, all
+
+p, admin, product, create, all
+p, admin, product, read, all
+p, admin, product, update, all
+p, admin, product, delete, all
+
+p, admin, invoice, create, all
+p, admin, invoice, read, all
+p, admin, invoice, update, all
+p, admin, invoice, delete, all
+p, admin, invoice, export, all
+
+p, admin, role, create, all
+p, admin, role, read, all
+p, admin, role, update, all
+p, admin, role, delete, all
+
+# 数据分析资源权限 - 管理员
+p, admin, dashboard, create, all
+p, admin, dashboard, read, all
+p, admin, dashboard, update, all
+p, admin, dashboard, delete, all
+p, admin, dashboard, export, all
+
+p, admin, customer_analysis, create, all
+p, admin, customer_analysis, read, all
+p, admin, customer_analysis, update, all
+p, admin, customer_analysis, delete, all
+p, admin, customer_analysis, export, all
+
+p, admin, opportunity_analysis, create, all
+p, admin, opportunity_analysis, read, all
+p, admin, opportunity_analysis, update, all
+p, admin, opportunity_analysis, delete, all
+p, admin, opportunity_analysis, export, all
+
+p, admin, performance_ranking, create, all
+p, admin, performance_ranking, read, all
+p, admin, performance_ranking, update, all
+p, admin, performance_ranking, delete, all
+p, admin, performance_ranking, export, all
+
+p, admin, project_analysis, create, all
+p, admin, project_analysis, read, all
+p, admin, project_analysis, update, all
+p, admin, project_analysis, delete, all
+p, admin, project_analysis, export, all
+
+# 普通用户角色权限
+p, user, customer, create, self
+p, user, customer, read, self
+p, user, customer, update, self
+p, user, customer, delete, self
+p, user, customer, export, self
+
+p, user, contact, create, self
+p, user, contact, read, self
+p, user, contact, update, self
+p, user, contact, delete, self
+
+p, user, follow_up, create, self
+p, user, follow_up, read, self
+p, user, follow_up, update, self
+p, user, follow_up, delete, self
+
+p, user, opportunity, create, self
+p, user, opportunity, read, self
+p, user, opportunity, update, self
+p, user, opportunity, delete, self
+
+p, user, contract, create, self
+p, user, contract, read, self
+p, user, contract, update, self
+p, user, contract, delete, self
+
+p, user, order, create, self
+p, user, order, read, self
+p, user, order, update, self
+p, user, order, delete, self
+
+p, user, product, read, all
+
+p, user, invoice, create, self
+p, user, invoice, read, self
+p, user, invoice, update, self
+p, user, invoice, delete, self
+p, user, invoice, export, self
+
+# 数据分析资源权限 - 普通用户
+p, user, dashboard, create, self
+p, user, dashboard, read, self
+p, user, dashboard, update, self
+p, user, dashboard, delete, self
+p, user, dashboard, export, self
+
+p, user, customer_analysis, create, self
+p, user, customer_analysis, read, self
+p, user, customer_analysis, update, self
+p, user, customer_analysis, delete, self
+p, user, customer_analysis, export, self
+
+p, user, opportunity_analysis, create, self
+p, user, opportunity_analysis, read, self
+p, user, opportunity_analysis, update, self
+p, user, opportunity_analysis, delete, self
+p, user, opportunity_analysis, export, self
+
+p, user, performance_ranking, create, self
+p, user, performance_ranking, read, self
+p, user, performance_ranking, update, self
+p, user, performance_ranking, delete, self
+p, user, performance_ranking, export, self
+
+p, user, project_analysis, create, self
+p, user, project_analysis, read, self
+p, user, project_analysis, update, self
+p, user, project_analysis, delete, self
+p, user, project_analysis, export, self
+
+# 示例用户角色分配
+# g, user:1, admin
+# g, user:2, user

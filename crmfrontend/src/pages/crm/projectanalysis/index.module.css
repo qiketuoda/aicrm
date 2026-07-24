@@ -1,0 +1,12 @@
+.project-analysis-page {
+  padding: 24px;
+}
+
+.project-analysis-page .ant-card {
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.project-analysis-page .ant-table-wrapper {
+  margin-top: 16px;
+}

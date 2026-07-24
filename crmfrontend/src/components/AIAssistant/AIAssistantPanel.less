@@ -1,0 +1,45 @@
+// \crmfrontend\src\components\AIAssistant\AIAssistantPanel.less
+.ai-assistant-panel {
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  
+  .ai-messages-container {
+    height: calc(100% - 120px);
+    overflow-y: auto;
+    padding-right: 8px;
+    
+    .ai-message-item {
+      &.user {
+        .ant-typography {
+          color: #1890ff;
+        }
+      }
+      
+      &.ai {
+        .ant-typography {
+          color: #52c41a;
+        }
+      }
+    }
+  }
+  
+  .ai-input-container {
+    position: absolute;
+    bottom: 24px;
+    left: 24px;
+    right: 24px;
+  }
+}
+
+.ai-assistant-float-btn {
+  z-index: 999;
+  
+  .ant-float-btn-body {
+    background-color: #1890ff;
+    border-color: #1890ff;
+    
+    &:hover {
+      background-color: #40a9ff;
+      border-color: #40a9ff;
+    }
+  }
+}
